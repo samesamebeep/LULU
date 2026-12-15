@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "roles": {
     "qin-lu": {
       "name": "秦璐",
@@ -17,10 +17,10 @@
       "stage": 1,
       "asset_key": "qin-lu",
       "path": "assets/secret-portraits/qin-lu/stage-1.png",
-      "bytes": 1062778,
+      "bytes": 1307902,
       "width": 1184,
-      "height": 1580,
-      "sha256": "87670b3ac482d8d9882e28992a0223f8514c4f3592694ec30a3a6a6ea2cd6045"
+      "height": 1680,
+      "sha256": "a9f9d8ee779584fc0aececc0937fe333c6dc8abfff7adc5cc1fbcf9cead0afac"
     },
     {
       "role": "qin-lu",
@@ -28,10 +28,10 @@
       "stage": 2,
       "asset_key": "qin-lu-stage-2",
       "path": "assets/secret-portraits/qin-lu/stage-2.png",
-      "bytes": 1165048,
+      "bytes": 1447810,
       "width": 1184,
-      "height": 1580,
-      "sha256": "386e4ba996e04e17b0d5ea4ec9d28774bf875febf7de7ebc7bc76a05a8b6316b"
+      "height": 1680,
+      "sha256": "22b3e0c227806dadb52c70e542e9248a08d1458be8f3db52fccf2289d7d2c62a"
     },
     {
       "role": "qin-lu",
@@ -39,10 +39,10 @@
       "stage": 3,
       "asset_key": "qin-lu-stage-3",
       "path": "assets/secret-portraits/qin-lu/stage-3.png",
-      "bytes": 1588797,
+      "bytes": 1799463,
       "width": 1184,
-      "height": 1580,
-      "sha256": "7f3d4c989c25c70ea8046533ba3e8311b955c1e9ef5667728a68ef3c19f90a7c"
+      "height": 1680,
+      "sha256": "a854b12f69580f38b2ec1242ea1c32aa6670d6382cda46488d121d71141b3620"
     },
     {
       "role": "qin-lu",
@@ -50,10 +50,10 @@
       "stage": 4,
       "asset_key": "qin-lu-stage-4",
       "path": "assets/secret-portraits/qin-lu/stage-4.png",
-      "bytes": 877180,
+      "bytes": 1115903,
       "width": 1184,
-      "height": 1580,
-      "sha256": "02cc6fb4ca3081be8cce91585440fc09b4d480226c421f64681df55ff4c1fd78"
+      "height": 1680,
+      "sha256": "8beb53e26c9215dff0d4cb23a96684684ac77bd924e56397162d3d4c47bea703"
     },
     {
       "role": "qin-lu",
@@ -61,10 +61,10 @@
       "stage": 5,
       "asset_key": "qin-lu-stage-5",
       "path": "assets/secret-portraits/qin-lu/stage-5.png",
-      "bytes": 1202243,
+      "bytes": 1419551,
       "width": 1184,
-      "height": 1580,
-      "sha256": "239f2a852585941d54ac87df8ffaf18c797367843475cb7aff88f539fcc7cfff"
+      "height": 1680,
+      "sha256": "bcc8358759f38f1b5d151a5083cd3614b8e92e29a7084e111ec89d4e330d1b46"
     },
     {
       "role": "qin-manhua",
@@ -105,10 +105,10 @@
       "stage": 4,
       "asset_key": "qin-manhua-stage-4",
       "path": "assets/secret-portraits/qin-manhua/stage-4.png",
-      "bytes": 1115399,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "b2d8d70113b2f858e942e9bb08cf149c8ce8594328529e2f8684e70d5f605c87"
+      "bytes": 1219966,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "4c893af1aabbf73ca731bf411d13c5f0ab892ff25022181b6c3c6829d7dfc84e"
     },
     {
       "role": "qin-manhua",
