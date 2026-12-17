@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "roles": {
     "qin-lu": {
       "name": "秦璐",
@@ -39,10 +39,10 @@
       "stage": 3,
       "asset_key": "qin-lu-stage-3",
       "path": "assets/secret-portraits/qin-lu/stage-3.png",
-      "bytes": 1799463,
+      "bytes": 1859452,
       "width": 1184,
       "height": 1680,
-      "sha256": "a854b12f69580f38b2ec1242ea1c32aa6670d6382cda46488d121d71141b3620"
+      "sha256": "7c7210b76ed0b19df3478ee609a456e8c70ec0d743b4543c584bd4546d30db47"
     },
     {
       "role": "qin-lu",
@@ -50,10 +50,10 @@
       "stage": 4,
       "asset_key": "qin-lu-stage-4",
       "path": "assets/secret-portraits/qin-lu/stage-4.png",
-      "bytes": 1115903,
+      "bytes": 1245370,
       "width": 1184,
       "height": 1680,
-      "sha256": "8beb53e26c9215dff0d4cb23a96684684ac77bd924e56397162d3d4c47bea703"
+      "sha256": "0e6c5da82c761d2ddda0f7c18dcfceb4a9eb68e17e7fab5b907269c392ebfb6f"
     },
     {
       "role": "qin-lu",
@@ -105,10 +105,10 @@
       "stage": 4,
       "asset_key": "qin-manhua-stage-4",
       "path": "assets/secret-portraits/qin-manhua/stage-4.png",
-      "bytes": 1219966,
+      "bytes": 1209207,
       "width": 1184,
       "height": 1680,
-      "sha256": "4c893af1aabbf73ca731bf411d13c5f0ab892ff25022181b6c3c6829d7dfc84e"
+      "sha256": "cfc097f779e089cf867772c9e207f32ca224bf646f818edae236bf7be3815b59"
     },
     {
       "role": "qin-manhua",
@@ -116,10 +116,10 @@
       "stage": 5,
       "asset_key": "qin-manhua-stage-5",
       "path": "assets/secret-portraits/qin-manhua/stage-5.png",
-      "bytes": 1259838,
+      "bytes": 1764700,
       "width": 1184,
       "height": 1680,
-      "sha256": "fdae9a85b27fefa94dc62c1504f0e562c69bcff3ef653581fee611892dd2c171"
+      "sha256": "82c16e689755c6b44203563d54fffd1cb2d6954b7cf8f130422a1bfd016bee0c"
     }
   ]
 }

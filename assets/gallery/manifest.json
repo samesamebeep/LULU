@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "images": [
     {
       "asset_key": "academy-1-m",
@@ -22,10 +22,10 @@
       "role": "qin-lu",
       "name": "秦璐",
       "path": "assets/gallery/saint-academy-purification/chapter-1/qin-lu.png",
-      "bytes": 1095806,
-      "width": 1264,
-      "height": 1568,
-      "sha256": "754b665726ffc40adf963acbb3f909fa6c9378312c13fba47159922e964e0352"
+      "bytes": 1295390,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "7ec1290435db95f3ed407706fbda4b845b1c084e8472209881768a57a5d07d99"
     },
     {
       "asset_key": "academy-2-m",
@@ -35,10 +35,10 @@
       "role": "qin-manhua",
       "name": "秦曼华",
       "path": "assets/gallery/saint-academy-purification/chapter-2/qin-manhua.png",
-      "bytes": 1421537,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "f0d3c0b75fb6a25a7c6bdb7177914b64d480ba74e501de786ac38feb868e0606"
+      "bytes": 1508914,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "61dcba21414876f2624984db3f1981c6a28fe57a6b2761dd75cb72ee0107fe66"
     },
     {
       "asset_key": "academy-2-l",
@@ -48,10 +48,10 @@
       "role": "qin-lu",
       "name": "秦璐",
       "path": "assets/gallery/saint-academy-purification/chapter-2/qin-lu.png",
-      "bytes": 1348972,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "e00302141e9f43ebc3dc5236c08ebd875f6002950ea385002fa8aaa78070a979"
+      "bytes": 1369853,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "0e78a3df26960c16cd67031c82817c5224cae8f562f885f6888087c6f03afc3c"
     },
     {
       "asset_key": "elden-1-m",
@@ -61,10 +61,10 @@
       "role": "qin-manhua",
       "name": "秦曼华",
       "path": "assets/gallery/elden-covenant/chapter-1/qin-manhua.png",
-      "bytes": 1647799,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "ade2940a9da1ceb11cf672d394dd0bf9f6e7ebe5812a5817c66d7288310b2f9a"
+      "bytes": 1711353,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "ad182c89013eeba9e882dbc35073f1ba489c35e28d978b2c383a651fd723fe18"
     },
     {
       "asset_key": "elden-1-l",
@@ -74,10 +74,10 @@
       "role": "qin-lu",
       "name": "秦璐",
       "path": "assets/gallery/elden-covenant/chapter-1/qin-lu.png",
-      "bytes": 1631023,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "a1fc21b373a6997a14f1b163dc11c85648035eaeadc9c2e659aff6b22cf07ea3"
+      "bytes": 1732323,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "5ac18964b058c28828b1ce0d04272c95482e3a2ca17cb53fdce6508323b2c84c"
     },
     {
       "asset_key": "elden-2-m",
@@ -87,10 +87,10 @@
       "role": "qin-manhua",
       "name": "秦曼华",
       "path": "assets/gallery/elden-covenant/chapter-2/qin-manhua.png",
-      "bytes": 1259141,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "0bbbc5f82e0e6a26dcc3a147f01cb840423267fced24b36166a0f86a6428670d"
+      "bytes": 1334569,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "e0c67575036319a275fec3f0f7c4b8f414a6e41b336b7b9698a42d767a6b3dfe"
     },
     {
       "asset_key": "elden-2-l",
@@ -100,10 +100,10 @@
       "role": "qin-lu",
       "name": "秦璐",
       "path": "assets/gallery/elden-covenant/chapter-2/qin-lu.png",
-      "bytes": 1208314,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "45fe8dbf0d2df4c295b40d920686e37b2f4aeb30a4877a55508c0c4e64305427"
+      "bytes": 1315939,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "eb0169202641fd0cb3bc6c53c8b483c69c05be7b02dd4adb414c62cc862e13fd"
     },
     {
       "asset_key": "elden-3-m",
@@ -113,10 +113,10 @@
       "role": "qin-manhua",
       "name": "秦曼华",
       "path": "assets/gallery/elden-covenant/chapter-3/qin-manhua.png",
-      "bytes": 1305158,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "459d7ac6d3dcd71a4e84a13b05a8b02f48ad723f962fcd0dc6a709d154c30b86"
+      "bytes": 1400463,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "17d6fc1d3514a71a9203e866e52a32d90da15a164d521ee28392d103d8ed53a8"
     },
     {
       "asset_key": "elden-3-l",
@@ -126,10 +126,10 @@
       "role": "qin-lu",
       "name": "秦璐",
       "path": "assets/gallery/elden-covenant/chapter-3/qin-lu.png",
-      "bytes": 1264893,
-      "width": 1152,
-      "height": 1728,
-      "sha256": "3965a253b80ebb96f91c67b9391be3d9ef9275f8c4b4522df63f07c1bbefcc9e"
+      "bytes": 1396531,
+      "width": 1184,
+      "height": 1680,
+      "sha256": "4cc83120ca24db694bb842490c295da1a22476f48aa2b9af36d4b1d297793634"
     }
   ]
 }
